@@ -1,0 +1,5 @@
+interface:
+  display_name: "Stanley's Skills"
+  short_description: "Personal preferences and on-demand skill management"
+policy:
+  allow_implicit_invocation: false
