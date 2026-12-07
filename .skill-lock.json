@@ -62,6 +62,16 @@
       "sourceUrl": "https://github.com/mattpocock/skills.git",
       "updatedAt": "2026-12-04T02:26:39.225Z"
     },
+    "create-readme": {
+      "commit": "8d5f0a6ce22af2bf95525d1a547fc59793f5cf9e",
+      "installedAt": "2026-12-07T10:57:54.368Z",
+      "skillFolderHash": "f65537a3461b663121fe195697979c17a8004ea5",
+      "skillPath": "skills/create-readme/SKILL.md",
+      "source": "github/awesome-copilot",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/github/awesome-copilot.git",
+      "updatedAt": "2026-12-07T10:57:54.368Z"
+    },
     "deploy-to-vercel": {
       "commit": "5a37a6329fbad3666c3207392a6a7c0110e92efb",
       "installedAt": "2026-12-05T03:48:25.315Z",
